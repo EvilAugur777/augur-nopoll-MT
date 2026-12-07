@@ -1,8 +1,8 @@
 # augur.nopoll — Отключение послебоевых опросов в «Мире Танков»
 
-[![Game](https://shields.io)](https://tanki.su)
-[![Release](https://shields.io)](https://github.com)
-[![License: MIT](https://shields.io)](LICENSE)
+[![Game](https://img.shields.io/badge/Мир%20Танков-1.47.0.0-orange.svg)](https://tanki.su/)
+[![Release](https://img.shields.io/github/v/release/EvilAugur777/augur-nopoll-MT?label=Последний%20релиз&color=brightgreen)](https://github.com/EvilAugur777/augur-nopoll-MT/releases)
+[![License: MIT](https://img.shields.io/badge/Лицензия-MIT-blue.svg)](LICENSE)
 
 Лёгкий клиентский мод для **«Мира Танков» (Lesta Games)**, который полностью убирает навязчивое всплывающее окно послебоевого опроса (*«Насколько вам понравился бой?»*) и блокирует уведомления о нём в ангаре.
 
@@ -18,7 +18,7 @@
 
 ## 📥 Установка
 
-1. Перейдите в раздел **[Releases](https://github.com)** и скачайте файл **`augur.nopoll.mtmod`**.
+1. Перейдите в раздел **[Releases](https://github.com/EvilAugur777/augur-nopoll-MT/releases)** и скачайте файл **`augur.nopoll.mtmod`**.
 2. Скопируйте скачанный файл в папку модов актуального патча игры:
    ```text
    <Папка_с_игрой>\mods\1.47.0.0\
