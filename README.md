@@ -49,7 +49,7 @@
    ```text
    res/scripts/client/gui/mods/mod_augur_nopoll.pyc
    ```
-3. *(Опционально)* Добавьте файл `meta.xml` в корень пакета.
+3. Добавьте файл `meta.xml` в корень пакета.
 4. Упакуйте папку `res` (и `meta.xml`) в **ZIP-архив без сжатия** (`Store` / уровень сжатия `0`) и переименуйте его в `augur.nopoll.mtmod`.
 
 ---
